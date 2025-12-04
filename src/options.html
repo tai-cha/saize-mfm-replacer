@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saize MFM Replacer Settings</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 1.5em;
+      margin-bottom: 20px;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    input {
+      flex: 1;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      padding: 8px 16px;
+      background-color: #008000;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #006400;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      border: 1px solid #eee;
+      border-radius: 4px;
+    }
+
+    li {
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    li:last-child {
+      border-bottom: none;
+    }
+
+    .delete-btn {
+      background-color: #cc0000;
+      padding: 4px 8px;
+      font-size: 0.8em;
+    }
+
+    .delete-btn:hover {
+      background-color: #990000;
+    }
+
+    .description {
+      color: #666;
+      font-size: 0.9em;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Saize MFM Replacer 設定</h1>
+  <p class="description">
+    この拡張機能を有効にするドメインを追加してください。<br>
+    （例: misskey.io, sushi.ski など）
+  </p>
+
+  <div class="input-group">
+    <input type="text" id="domainInput" placeholder="ドメインを入力 (例: misskey.io)">
+    <button id="addBtn">追加</button>
+  </div>
+
+  <ul id="domainList">
+    <!-- List items will be added here -->
+  </ul>
+
+  <script type="module" src="options.js"></script>
+</body>
+
+</html>

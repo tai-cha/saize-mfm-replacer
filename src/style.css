@@ -1,0 +1,30 @@
+.saize-replaced {
+  --saize-color: #0aa546;
+  font-weight: bold;
+  /* saize color */
+  background-color: var(--saize-color);
+  color: var(--MI_THEME-fgOnAccent);
+  cursor: help;
+  font-size: 0.8em;
+  padding: 2px calc(2px + 0.2em) 2px 2px;
+  border-radius: 6px;
+
+  .saize-id {
+    background-color: var(--MI_THEME-panel);
+    /* saize color */
+    color: var(--saize-color);
+
+    padding: 4px calc(4px + 0.4em);
+    margin-left: 0.2em;
+    border-radius: 4px;
+  }
+}
+
+.saize-replaced:hover {
+  text-decoration: underline;
+}
+
+.saize-error {
+  color: inherit;
+  font-weight: inherit;
+}
