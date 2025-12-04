@@ -23,6 +23,8 @@ interface MenuResponse {
 }
 
 let menuCache: MenuItem[] | null = null;
+// Data source: saizeriya-menus by ryohidaka (MIT License)
+// https://github.com/ryohidaka/saizeriya-menus
 const DATA_URL = 'https://raw.githubusercontent.com/ryohidaka/saizeriya-menus/refs/heads/main/saizeriya.json';
 
 export async function fetchMenuData(): Promise<MenuItem[]> {
