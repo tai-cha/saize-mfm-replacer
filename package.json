@@ -8,8 +8,8 @@
     "build": "vite build"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "tai-cha",
+  "license": "AGPL-3.0-only",
   "devDependencies": {
     "@types/chrome": "^0.1.32",
     "@types/node": "^24.10.1",
